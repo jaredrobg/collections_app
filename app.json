@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Gestion Movil",
+    "slug": "gestion-movil",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/splash.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.gestionmovil.gestionmovil",
+      "permissions": ["INTERNET"],
+      "usesCleartextTraffic": true,
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBtWUHDgGugnudRF9m6gw6l7c_BP56cy50"
+        }
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "cef55951-f19e-414a-bd6b-58fbcbb56120"
+      }
+    },
+    "owner": "jared.robg"
+  }
+}
